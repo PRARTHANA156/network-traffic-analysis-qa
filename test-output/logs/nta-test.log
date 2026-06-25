@@ -1,0 +1,28 @@
+2026-06-25 13:47:54.421 [main] INFO  com.nta.utils.TestBase — ========== Starting Test : TC-FILTER-001: Valid protocol filter 'tcp' shows only TCP packets ==========
+2026-06-25 13:48:17.269 [main] INFO  com.nta.pages.DashboardPage — Starting packet capture
+2026-06-25 13:48:17.273 [main] DEBUG com.nta.pages.BasePage — Clicking: By.id: btn-capture-start
+2026-06-25 13:48:37.865 [main] INFO  com.nta.utils.TestBase — ========== Finished Test : TC-FILTER-001: Valid protocol filter 'tcp' shows only TCP packets ==========
+2026-06-25 13:48:38.366 [main] WARN  com.nta.listeners.ScreenshotListener — TEST FAILED: TC-FILTER-001: Valid protocol filter 'tcp' shows only TCP packets
+2026-06-25 13:48:38.366 [main] WARN  com.nta.listeners.ScreenshotListener — Cause: Expected condition failed: waiting for element to be clickable: By.id: btn-capture-start (tried for 15 second(s) with 500 milliseconds interval)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '22.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.103, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\Prartana\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:56209}, goog:processID: 14808, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:56209/devtoo..., se:cdpVersion: 149.0.7827.103, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 36da2dfb9e88cfa31788bcc431dad74d
+2026-06-25 13:48:38.581 [main] INFO  com.nta.utils.TestBase — ========== Starting Test : TC-FILTER-002: Valid protocol filter 'udp' shows only UDP packets ==========
+2026-06-25 13:48:41.877 [main] INFO  com.nta.pages.DashboardPage — Starting packet capture
+2026-06-25 13:48:41.879 [main] DEBUG com.nta.pages.BasePage — Clicking: By.id: btn-capture-start
+2026-06-25 13:48:43.560 [main] INFO  com.nta.utils.TestBase — ========== Finished Test : TC-FILTER-002: Valid protocol filter 'udp' shows only UDP packets ==========
+2026-06-25 13:48:43.683 [main] WARN  com.nta.listeners.ScreenshotListener — TEST FAILED: TC-FILTER-002: Valid protocol filter 'udp' shows only UDP packets
+2026-06-25 13:48:43.684 [main] WARN  com.nta.listeners.ScreenshotListener — Cause: invalid session id: session deleted as the browser has closed the connection
+from disconnected: unable to send message to renderer
+  (Session info: chrome=149.0.7827.103)
+Build info: version: '4.18.1', revision: 'b1d3319b48'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '22.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [ee1cddd39d93c6e76f26d198250e05c7, findElement {using=id, value=btn-capture-start}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 149.0.7827.103, chrome: {chromedriverVersion: 149.0.7827.155 (07b52360cc1..., userDataDir: C:\Users\Prartana\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:12545}, goog:processID: 22064, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:12545/devtoo..., se:cdpVersion: 149.0.7827.103, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ee1cddd39d93c6e76f26d198250e05c7
+2026-06-25 13:48:43.717 [main] INFO  com.nta.utils.TestBase — ========== Starting Test : TC-FILTER-003: Filter by source IP address ==========
+2026-06-25 13:48:47.494 [main] INFO  com.nta.pages.DashboardPage — Starting packet capture
+2026-06-25 13:48:47.495 [main] DEBUG com.nta.pages.BasePage — Clicking: By.id: btn-capture-start
